@@ -7,7 +7,6 @@ import {
   BeatIcon,
   BuildIcon,
   ClockIcon,
-  CrosshairIcon,
   MindIcon,
   SparkLogoIcon,
   TrophyIcon,
@@ -163,8 +162,8 @@ export default function HomePage() {
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-4 py-1.5 text-xs font-medium text-neutral-200 backdrop-blur-sm">
             <SparkLogoIcon className="h-3.5 w-3.5 text-cyan-300" />
             {t(
-              "4 viral oyun konsepti • 3D FPS + Sosial + Ritm + Fizika",
-              "4 viral game concepts • 3D FPS + Social + Rhythm + Physics"
+              "3 viral oyun konsepti • Tək platforma • Brauzerdə dərhal oyna",
+              "3 viral game concepts • One platform • Play instantly in browser"
             )}
           </div>
 
@@ -197,92 +196,6 @@ export default function HomePage() {
             <div className="flex items-center gap-2 text-neutral-200">
               <TrophyIcon className="h-4 w-4 text-amber-300" />
               <span>{t("Clip & paylaşma dostu", "Built for clips & sharing")}</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Featured 3D Flagship Banner: RIFTBREAK */}
-      <section className="mx-auto max-w-7xl px-4 pb-8 sm:px-6">
-        <div className="group relative overflow-hidden rounded-3xl border border-rose-400/35 bg-gradient-to-br from-[#190a24] via-[#0e1428] to-[#081b29] p-6 sm:p-10 shadow-2xl shadow-purple-950/30">
-          <div className="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full bg-rose-500/20 blur-[90px]" />
-          <div className="pointer-events-none absolute -bottom-24 left-1/4 h-72 w-72 rounded-full bg-cyan-500/15 blur-[90px]" />
-
-          <div className="relative grid grid-cols-1 gap-8 lg:grid-cols-12 items-center">
-            <div className="lg:col-span-7 space-y-4">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-500/20 border border-rose-400/40 px-3 py-1 text-xs font-extrabold text-rose-200">
-                  <CrosshairIcon className="h-3.5 w-3.5" />
-                  {t("YENİ • 3D FPS HERO SHOOTER", "NEW • 3D FPS HERO SHOOTER")}
-                </span>
-                <span className="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-cyan-200">
-                  Three.js WebGL
-                </span>
-              </div>
-
-              <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-white">
-                RIFT<span className="bg-gradient-to-r from-rose-400 via-purple-400 to-cyan-300 bg-clip-text text-transparent">BREAK</span>
-              </h2>
-
-              <p className="text-sm sm:text-base text-neutral-300 leading-relaxed max-w-2xl">
-                {t(
-                  "Yüksək qrafikalı 3D sci-fi arena! 5 unikal qəhrəman (VEX, KRONOS, TITAN, VOLT, LYRA), hər birinin öz 3D silahı və işlək Q / E / X bacarıqları, dəyişən Rift qravitasiya dalğaları və headshot sistemi.",
-                  "High-craft 3D sci-fi arena! 5 unique heroes (VEX, KRONOS, TITAN, VOLT, LYRA), custom 3D weapons, working Q / E / X abilities, dynamic Rift low-gravity shifts, and 2x headshot crits."
-                )}
-              </p>
-
-              <div className="flex flex-wrap items-center gap-2 pt-1">
-                {["VEX", "KRONOS", "TITAN", "VOLT", "LYRA"].map((name, i) => {
-                  const colors = [
-                    "bg-purple-500/20 text-purple-200 border-purple-400/30",
-                    "bg-cyan-500/20 text-cyan-200 border-cyan-400/30",
-                    "bg-amber-500/20 text-amber-200 border-amber-400/30",
-                    "bg-emerald-500/20 text-emerald-200 border-emerald-400/30",
-                    "bg-rose-500/20 text-rose-200 border-rose-400/30",
-                  ];
-                  return (
-                    <span
-                      key={name}
-                      className={`rounded-lg border px-2.5 py-1 text-xs font-extrabold ${colors[i]}`}
-                    >
-                      {name}
-                    </span>
-                  );
-                })}
-              </div>
-
-              <div className="pt-2">
-                <Link
-                  href="/riftbreak"
-                  className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-rose-500 via-purple-500 to-cyan-400 px-7 py-3.5 text-sm font-black text-white shadow-xl transition hover:scale-[1.02]"
-                >
-                  {t("3D Arenaya Gir", "Play 3D Arena")}
-                  <ArrowRightIcon className="h-4 w-4" />
-                </Link>
-              </div>
-            </div>
-
-            <div className="lg:col-span-5 grid grid-cols-2 gap-3 text-xs">
-              <div className="rounded-2xl border border-white/10 bg-black/45 p-4">
-                <p className="text-neutral-400">{t("Qəhrəmanlar", "Heroes")}</p>
-                <p className="mt-1 text-2xl font-black text-white">5</p>
-                <p className="mt-0.5 text-[11px] text-cyan-300">
-                  {t("Hər birinin 3 özəl gücü", "3 abilities each")}
-                </p>
-              </div>
-              <div className="rounded-2xl border border-white/10 bg-black/45 p-4">
-                <p className="text-neutral-400">{t("Silah Modelləri", "3D Weapons")}</p>
-                <p className="mt-1 text-2xl font-black text-white">5</p>
-                <p className="mt-0.5 text-[11px] text-rose-300">
-                  Pistol, Pulse, Shotgun, SMG, Railgun
-                </p>
-              </div>
-              <div className="col-span-2 rounded-2xl border border-white/10 bg-black/45 p-4">
-                <p className="text-neutral-400">{t("Arena Hadisəsi", "Arena Event")}</p>
-                <p className="mt-1 text-sm font-extrabold text-fuchsia-300">
-                  {t("Rift Dalğası • Aşağı Qravitasiya & Dəyişən Divarlar", "Rift Wave • Low Gravity & Shifting Monoliths")}
-                </p>
-              </div>
             </div>
           </div>
         </div>

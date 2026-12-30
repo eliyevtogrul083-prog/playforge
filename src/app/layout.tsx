@@ -4,9 +4,9 @@ import { I18nProvider } from "@/lib/i18n";
 import { Navbar } from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  title: "PlayForge — RIFTBREAK 3D, MindClash, BeatForge & Build & Break",
+  title: "PlayForge — MindClash, BeatForge & Build & Break",
   description:
-    "Four fast, creative, competitive web game arenas in one platform: 3D hero shooter, social deduction, rhythm dueling, and 2-minute physics building.",
+    "Three fast, creative, competitive web game arenas in one platform: social deduction, rhythm dueling, and 2-minute physics building.",
 };
 
 export default function RootLayout({

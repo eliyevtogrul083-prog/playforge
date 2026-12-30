@@ -11,7 +11,6 @@ export function Navbar() {
 
   const navItems = [
     { href: "/", label: t("Ana Səhifə", "Hub"), accent: "text-white" },
-    { href: "/riftbreak", label: "RIFTBREAK 3D", accent: "text-rose-300" },
     { href: "/mindclash", label: "MindClash", accent: "text-violet-300" },
     { href: "/beatforge", label: "BeatForge", accent: "text-cyan-300" },
     { href: "/build-break", label: "Build & Break", accent: "text-amber-300" },
@@ -29,7 +28,7 @@ export function Navbar() {
               Play<span className="bg-gradient-to-r from-violet-400 via-cyan-300 to-amber-300 bg-clip-text text-transparent">Forge</span>
             </span>
             <span className="hidden sm:block text-[10px] font-medium uppercase tracking-widest text-neutral-500">
-              {t("4-ü 1-də Oyun Arenası", "4-in-1 Viral Arena")}
+              {t("3-ü 1-də Oyun Arenası", "3-in-1 Viral Arena")}
             </span>
           </div>
         </Link>
