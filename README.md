@@ -1,7 +1,8 @@
 # PlayForge
 
-3 viral web oyun konseptini birləşdirən **Next.js 16 (App Router + TypeScript + Tailwind CSS v4)** platforması (AZ / EN dil dəstəyi ilə):
+4 viral web oyun konseptini birləşdirən **Next.js 16 (App Router + TypeScript + Three.js + Tailwind CSS v4)** platforması (AZ / EN dil dəstəyi ilə):
 
+0. **RIFTBREAK** (`/riftbreak`) — **3D FPS Hero Shooter (Three.js WebGL)**: 5 unikal qəhrəman (`VEX`, `KRONOS`, `TITAN`, `VOLT`, `LYRA`), fərqli 3D silah modelləri, işlək `Q / E / X` bacarıqları, dəyişən Rift qravitasiya dalğaları, headshot sistemi, mini-radar və AI rəqib botlar.
 1. **MindClash** (`/mindclash`) — 6 oyunçulu sosial dəlil və aldatma arenası (90 saniyəlik raundlar, dəlil lövhəsi, sual-cavab, səsvermə və öz detektiv ssenarini yaratma).
 2. **BeatForge** (`/beatforge`) — 1v1 canlı ritm dueli (Web Audio beat sintezi, D/F/J/K + toxunma, kombo/dəqiqlik sistemi və 32-addımlı Beat-Map redaktoru).
 3. **Build & Break** (`/build-break`) — 2 dəqiqəlik fizika icad və dağıtma arenası (60 san tikinti / 10 hissə limiti, 60 san top atışı, TNT zəncirvari partlayışları, yay panel və nüvə hədəfi).
